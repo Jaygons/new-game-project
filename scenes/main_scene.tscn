@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://xuhg2x2ph7jy"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_2uxh7"]
+
+[node name="Main scene" type="Node2D" unique_id=1487412652]
+
+[node name="Player" type="Node2D" parent="." unique_id=1979808785]
+material = SubResource("CanvasItemMaterial_2uxh7")
