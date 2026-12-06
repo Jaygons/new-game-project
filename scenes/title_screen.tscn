@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://hhybejs82qhl"]
 
 [ext_resource type="Texture2D" uid="uid://cg37sfdtwiuis" path="res://image/Screenshot 2024-12-31 erer.png" id="1_fgkus"]
-[ext_resource type="Texture2D" uid="uid://bpv2d4l2gjp0h" path="res://image/PLAU.png" id="2_mgrm8"]
-[ext_resource type="Texture2D" uid="uid://cati15nuwpu44" path="res://image/OPTONS2.png" id="3_dc4i4"]
-[ext_resource type="Texture2D" uid="uid://dhdcd2numw0gc" path="res://image/EXIT1.png" id="4_e54dn"]
+[ext_resource type="Texture2D" uid="uid://bwmn1q7xtdbvo" path="res://image/play3.png" id="2_mgrm8"]
+[ext_resource type="Texture2D" uid="uid://5hsj6v4k8nti" path="res://image/options2.png" id="3_dc4i4"]
+[ext_resource type="Texture2D" uid="uid://dxp78xq8awfge" path="res://image/Exit 2.png" id="4_e54dn"]
 
 [node name="Title screen" type="Control" unique_id=778794500]
 layout_mode = 3
@@ -22,46 +22,36 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_fgkus")
 
-[node name="PLay" type="TextureButton" parent="." unique_id=1297426904]
+[node name="TextureButton" type="TextureButton" parent="." unique_id=579133598]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.476
-anchor_top = 0.43500003
-anchor_right = 0.476
-anchor_bottom = 0.43500003
-offset_left = -109.35196
-offset_top = -95.880035
-offset_right = -59.35196
-offset_bottom = -70.880035
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -154.0
+offset_top = -213.0
+offset_right = -59.0
+offset_bottom = -165.0
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(5, 5)
+scale = Vector2(3, 3)
 texture_normal = ExtResource("2_mgrm8")
 
-[node name="Options" type="TextureButton" parent="." unique_id=376274110]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.47900003
-anchor_top = 0.44700003
-anchor_right = 0.47900003
-anchor_bottom = 0.44700003
-offset_left = -154.80804
-offset_top = 47.344025
-offset_right = -87.808044
-offset_bottom = 69.344025
-scale = Vector2(5, 5)
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=198710028]
+layout_mode = 0
+offset_left = 377.0
+offset_top = 224.0
+offset_right = 508.00003
+offset_bottom = 272.0
+scale = Vector2(3, 3)
 texture_normal = ExtResource("3_dc4i4")
 
-[node name="TextureButton" type="TextureButton" parent="." unique_id=1210478534]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.48100004
-anchor_top = 0.60300004
-anchor_right = 0.48100004
-anchor_bottom = 0.60300004
-offset_left = -97.11206
-offset_top = 61.25598
-offset_right = -48.11206
-offset_bottom = 87.25598
-scale = Vector2(5, 5)
+[node name="TextureButton3" type="TextureButton" parent="." unique_id=1711359951]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 344.0
+offset_right = 520.0
+offset_bottom = 384.0
+scale = Vector2(3, 3)
 texture_normal = ExtResource("4_e54dn")
