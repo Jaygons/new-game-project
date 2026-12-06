@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://hhybejs82qhl"]
 
 [ext_resource type="Texture2D" uid="uid://cg37sfdtwiuis" path="res://image/Screenshot 2024-12-31 erer.png" id="1_fgkus"]
+[ext_resource type="Texture2D" uid="uid://bpv2d4l2gjp0h" path="res://image/PLAU.png" id="2_mgrm8"]
+[ext_resource type="Texture2D" uid="uid://cati15nuwpu44" path="res://image/OPTONS2.png" id="3_dc4i4"]
+[ext_resource type="Texture2D" uid="uid://dhdcd2numw0gc" path="res://image/EXIT1.png" id="4_e54dn"]
 
 [node name="Title screen" type="Control" unique_id=778794500]
 layout_mode = 3
@@ -18,3 +21,47 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_fgkus")
+
+[node name="PLay" type="TextureButton" parent="." unique_id=1297426904]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.476
+anchor_top = 0.43500003
+anchor_right = 0.476
+anchor_bottom = 0.43500003
+offset_left = -119.35196
+offset_top = -96.880035
+offset_right = -69.35196
+offset_bottom = -71.880035
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(5, 5)
+texture_normal = ExtResource("2_mgrm8")
+
+[node name="Options" type="TextureButton" parent="." unique_id=376274110]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.47900003
+anchor_top = 0.44700003
+anchor_right = 0.47900003
+anchor_bottom = 0.44700003
+offset_left = -153.80804
+offset_top = 49.343994
+offset_right = -86.808044
+offset_bottom = 71.343994
+scale = Vector2(5, 5)
+texture_normal = ExtResource("3_dc4i4")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1210478534]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.48100004
+anchor_top = 0.60300004
+anchor_right = 0.48100004
+anchor_bottom = 0.60300004
+offset_left = -98.11209
+offset_top = 64.25601
+offset_right = -49.11209
+offset_bottom = 90.25601
+scale = Vector2(5, 5)
+texture_normal = ExtResource("4_e54dn")
