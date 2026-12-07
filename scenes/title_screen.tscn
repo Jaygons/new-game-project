@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://hhybejs82qhl"]
 
+[ext_resource type="Script" uid="uid://crkqoe3aitmnx" path="res://scenes/title_screen.gd" id="1_dc4i4"]
 [ext_resource type="Texture2D" uid="uid://cg37sfdtwiuis" path="res://image/Screenshot 2024-12-31 erer.png" id="1_fgkus"]
 [ext_resource type="Texture2D" uid="uid://bwmn1q7xtdbvo" path="res://image/play3.png" id="2_mgrm8"]
 [ext_resource type="Texture2D" uid="uid://5hsj6v4k8nti" path="res://image/options2.png" id="3_dc4i4"]
@@ -12,6 +13,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_dc4i4")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1352029235]
 layout_mode = 1
@@ -24,15 +26,15 @@ texture = ExtResource("1_fgkus")
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=579133598]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -154.0
-offset_top = -213.0
-offset_right = -59.0
-offset_bottom = -165.0
+anchors_preset = -1
+anchor_left = 0.49
+anchor_top = 0.282
+anchor_right = 0.49
+anchor_bottom = 0.282
+offset_left = -142.47998
+offset_top = -71.73601
+offset_right = -47.47998
+offset_bottom = -23.736008
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(3, 3)
@@ -55,3 +57,5 @@ offset_right = 520.0
 offset_bottom = 384.0
 scale = Vector2(3, 3)
 texture_normal = ExtResource("4_e54dn")
+
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]
