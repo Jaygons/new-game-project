@@ -69,3 +69,7 @@ tile_set = SubResource("TileSet_d6yqb")
 
 [node name="TileMapLayer3" type="TileMapLayer" parent="." unique_id=1940205371]
 tile_set = SubResource("TileSet_xn0nq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=632685579]
+position = Vector2(360, 39)
+rotation = -3.8868482
