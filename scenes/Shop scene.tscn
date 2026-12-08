@@ -1,10 +1,6 @@
 [gd_scene format=3 uid="uid://dejx1j1lxbrjh"]
 
-[ext_resource type="Texture2D" uid="uid://dbrjptw6pyp1y" path="res://image/Shop icon.png" id="1_02ta8"]
 [ext_resource type="FontFile" uid="uid://b14i274p51s7o" path="res://BoldPixels.ttf" id="2_53x21"]
-[ext_resource type="Texture2D" uid="uid://d28t8v6qabia0" path="res://image/ability border.png" id="3_1m2uq"]
-[ext_resource type="Texture2D" uid="uid://em1mcty1d3t4" path="res://image/Ability icon.png" id="4_n4ch1"]
-[ext_resource type="Texture2D" uid="uid://b4ugmjg4qpnew" path="res://image/buy icn1.png" id="5_6hkxc"]
 [ext_resource type="Texture2D" uid="uid://d4g8ehcsvsfcp" path="res://image/Shopui2.png" id="6_cdgxv"]
 [ext_resource type="Texture2D" uid="uid://1s0epefov0s8" path="res://image/cirlce2.png" id="7_xp7fg"]
 [ext_resource type="Texture2D" uid="uid://c4mdh3wdtosq5" path="res://image/CAPTAIN.png" id="8_thdnv"]
@@ -14,27 +10,6 @@
 [ext_resource type="Texture2D" uid="uid://bicecqr2fe76g" path="res://image/Mage.png" id="12_wml3c"]
 [ext_resource type="Texture2D" uid="uid://dd3xi70p4h56s" path="res://image/shiparright.png" id="13_ir5bt"]
 
-[sub_resource type="FontVariation" id="FontVariation_wccwa"]
-base_font = ExtResource("2_53x21")
-
-[sub_resource type="LabelSettings" id="LabelSettings_bphbc"]
-font_color = Color(0, 0, 0, 1)
-
-[sub_resource type="FontVariation" id="FontVariation_bphbc"]
-base_font = ExtResource("2_53x21")
-
-[sub_resource type="LabelSettings" id="LabelSettings_wccwa"]
-font_size = 11
-font_color = Color(1, 1, 0.07058824, 1)
-
-[sub_resource type="FontVariation" id="FontVariation_xp7fg"]
-base_font = ExtResource("2_53x21")
-spacing_space = -2
-
-[sub_resource type="LabelSettings" id="LabelSettings_xc1so"]
-paragraph_spacing = -5.965
-font_size = 7
-
 [sub_resource type="FontVariation" id="FontVariation_ov5og"]
 base_font = ExtResource("2_53x21")
 
@@ -42,54 +17,10 @@ base_font = ExtResource("2_53x21")
 font = SubResource("FontVariation_ov5og")
 font_size = 26
 font_color = Color(1, 1, 0.42745098, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
 
 [node name="Node2D" type="Node2D" unique_id=405248500]
-
-[node name="ShopIcon" type="Sprite2D" parent="." unique_id=1191643091]
-position = Vector2(93, 138)
-texture = ExtResource("1_02ta8")
-
-[node name="Label" type="Label" parent="ShopIcon" unique_id=40846030]
-offset_left = -23.000004
-offset_top = -110.00001
-offset_right = 27.999996
-offset_bottom = -87.00001
-scale = Vector2(0.655, 0.655)
-theme_override_fonts/font = SubResource("FontVariation_wccwa")
-text = "Captain"
-label_settings = SubResource("LabelSettings_bphbc")
-
-[node name="AbilityBorder" type="Sprite2D" parent="." unique_id=1208308535]
-position = Vector2(96, 41)
-texture = ExtResource("3_1m2uq")
-
-[node name="AbilityIcon" type="Sprite2D" parent="." unique_id=773501952]
-position = Vector2(51, 40)
-texture = ExtResource("4_n4ch1")
-
-[node name="Label" type="Label" parent="." unique_id=2055876453]
-offset_left = 116.0
-offset_top = 38.0
-offset_right = 143.0
-offset_bottom = 52.0
-theme_override_fonts/font = SubResource("FontVariation_bphbc")
-text = "100"
-label_settings = SubResource("LabelSettings_wccwa")
-
-[node name="BuyIcn1" type="Sprite2D" parent="." unique_id=18437503]
-position = Vector2(134, 44)
-texture = ExtResource("5_6hkxc")
-
-[node name="Label2" type="Label" parent="." unique_id=1944537876]
-offset_left = 66.0
-offset_top = 37.0
-offset_right = 146.0
-offset_bottom = 57.0
-theme_override_constants/line_spacing = 87
-theme_override_fonts/font = SubResource("FontVariation_xp7fg")
-text = "Increases base 
-damage by 10"
-label_settings = SubResource("LabelSettings_xc1so")
 
 [node name="Shopui2" type="Sprite2D" parent="." unique_id=147091584]
 position = Vector2(272, 104)
