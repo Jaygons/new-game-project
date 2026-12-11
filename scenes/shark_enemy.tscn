@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cftp1e735alob"]
+
+[ext_resource type="Script" uid="uid://clewkitmcidf6" path="res://scenes/shark_enemy.gd" id="1_0gt1q"]
+[ext_resource type="Texture2D" uid="uid://bpt4u6oxnd83w" path="res://image/shark emney.png" id="1_8n7fj"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_v8lpp"]
+radius = 4.0
+
+[node name="SharkEnemy" type="Area2D" unique_id=137398637]
+script = ExtResource("1_0gt1q")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1267361027]
+texture = ExtResource("1_8n7fj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=205003120]
+position = Vector2(0, -2)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_v8lpp")
